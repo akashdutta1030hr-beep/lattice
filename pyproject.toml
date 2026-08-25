@@ -1,0 +1,60 @@
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "lattice-rag"
+version = "0.1.0"
+description = "Production-grade hybrid retrieval, RAG, and evaluation toolkit"
+readme = "README.md"
+requires-python = ">=3.10"
+license = { text = "MIT" }
+authors = [
+    { name = "Akash Dutta", email = "akashdutta1030hr@gmail.com" },
+]
+keywords = [
+    "rag",
+    "retrieval",
+    "bm25",
+    "evaluation",
+    "llm",
+    "nlp",
+    "information-retrieval",
+    "hybrid-search",
+]
+classifiers = [
+    "Development Status :: 4 - Beta",
+    "Intended Audience :: Developers",
+    "License :: OSI Approved :: MIT License",
+    "Programming Language :: Python :: 3.10",
+    "Programming Language :: Python :: 3.11",
+    "Programming Language :: Python :: 3.12",
+    "Topic :: Scientific/Engineering :: Artificial Intelligence",
+]
+dependencies = [
+    "numpy>=1.26",
+]
+
+[project.optional-dependencies]
+dev = ["pytest>=8.0", "ruff>=0.6"]
+
+[project.scripts]
+lattice = "lattice.cli:main"
+
+[project.urls]
+Homepage = "https://github.com/akashdutta1030hr-beep/lattice"
+Issues = "https://github.com/akashdutta1030hr-beep/lattice/issues"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["src"]
+
+[tool.ruff]
+line-length = 100
+target-version = "py310"
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "UP", "B"]
