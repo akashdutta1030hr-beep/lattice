@@ -50,7 +50,13 @@ pip install -e ".[dev]"
 
 ## 60-second retrieval eval
 
+See **[docs/DEMO.md](docs/DEMO.md)** for a copy-paste terminal walkthrough and interview talking points.
+
 ```bash
+./scripts/demo.sh
+```
+
+Or step by step:
 python -m lattice.cli eval \
   --corpus examples/corpus.jsonl \
   --dataset examples/queries.jsonl \
