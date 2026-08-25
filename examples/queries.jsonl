@@ -1,0 +1,5 @@
+{"query_id": "q1", "query": "how does bm25 rank documents", "relevant": ["d1"]}
+{"query_id": "q2", "query": "combine lexical and dense rankings", "relevant": ["d3"]}
+{"query_id": "q3", "query": "metrics for search quality", "relevant": ["d4"]}
+{"query_id": "q4", "query": "retrieval augmented generation pipeline", "relevant": ["d5"]}
+{"query_id": "q5", "query": "uncertainty in retrieval evaluation", "relevant": ["d6"]}

@@ -1,0 +1,6 @@
+{"doc_id": "d1", "text": "Okapi BM25 ranks documents by term frequency, inverse document frequency, and document length normalization."}
+{"doc_id": "d2", "text": "Dense retrievers embed queries and documents into a shared vector space and rank by cosine similarity."}
+{"doc_id": "d3", "text": "Reciprocal Rank Fusion combines ranked lists from heterogeneous retrievers without calibrating raw scores."}
+{"doc_id": "d4", "text": "nDCG, MRR, and Recall@k are standard information-retrieval metrics for evaluating search quality."}
+{"doc_id": "d5", "text": "A RAG pipeline retrieves supporting passages, builds a grounded prompt, and then generates an answer."}
+{"doc_id": "d6", "text": "Bootstrap confidence intervals communicate evaluation uncertainty on small labeled query sets."}
