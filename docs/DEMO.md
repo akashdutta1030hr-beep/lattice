@@ -56,7 +56,7 @@ python -m lattice.cli eval \
   -k 3
 ```
 
-## What to explain in an interview
+## Design decisions
 
 1. **Why Lucene-style BM25 IDF?** Rare terms stay positive; classic Robertson IDF can go negative.
 2. **Why RRF instead of score normalization?** Lexical scores and cosine similarity are not on the same scale.
