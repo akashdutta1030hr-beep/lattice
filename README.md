@@ -8,7 +8,7 @@
 
 Lattice is a small, typed Python library for the part of an LLM stack that actually decides quality: **what you retrieve, how you fuse rankers, and how you prove the system got better**.
 
-It does not wrap LangChain. BM25, Reciprocal Rank Fusion, nDCG, and bootstrap confidence intervals are implemented here so you can read every line in an interview — and so tests run with zero API keys.
+It does not wrap LangChain. BM25, Reciprocal Rank Fusion, nDCG, and bootstrap confidence intervals are implemented here, so every line is readable and the tests run with zero API keys.
 
 ## Why this exists
 
@@ -50,7 +50,7 @@ pip install -e ".[dev]"
 
 ## 60-second retrieval eval
 
-See **[docs/DEMO.md](docs/DEMO.md)** for a copy-paste terminal walkthrough and interview talking points.
+See **[docs/DEMO.md](docs/DEMO.md)** for a copy-paste terminal walkthrough and design notes.
 
 ```bash
 ./scripts/demo.sh
